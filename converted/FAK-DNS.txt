@@ -18,7 +18,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/0006111xtz2.shop/]https://doh.pub/dns-query https://doh.360.cn
 [/0006266.com/]https://doh.pub/dns-query https://doh.360.cn
 [/00063.xin/]https://doh.pub/dns-query https://doh.360.cn
-[/000678.xin/]https://doh.pub/dns-query https://doh.360.cn
 [/000700.com/]https://doh.pub/dns-query https://doh.360.cn
 [/000714.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/000793.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -167,7 +166,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/01jinhua.com/]https://doh.pub/dns-query https://doh.360.cn
 [/01jzw.com/]https://doh.pub/dns-query https://doh.360.cn
 [/01p6xc08451.xin/]https://doh.pub/dns-query https://doh.360.cn
-[/01pxzw0737.xin/]https://doh.pub/dns-query https://doh.360.cn
 [/01rv.com/]https://doh.pub/dns-query https://doh.360.cn
 [/01skjj.com/]https://doh.pub/dns-query https://doh.360.cn
 [/01studio.cc/]https://doh.pub/dns-query https://doh.360.cn
@@ -719,7 +717,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/0771.tv/]https://doh.pub/dns-query https://doh.360.cn
 [/07712008.com/]https://doh.pub/dns-query https://doh.360.cn
 [/07715555555.com/]https://doh.pub/dns-query https://doh.360.cn
-[/0771cts.com/]https://doh.pub/dns-query https://doh.360.cn
 [/0771cyts.com/]https://doh.pub/dns-query https://doh.360.cn
 [/0771rc.com/]https://doh.pub/dns-query https://doh.360.cn
 [/0772fang.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -874,7 +871,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/0de41y26132.xin/]https://doh.pub/dns-query https://doh.360.cn
 [/0dian8.org/]https://doh.pub/dns-query https://doh.360.cn
 [/0dmhu412466.xin/]https://doh.pub/dns-query https://doh.360.cn
-[/0dou490764.xin/]https://doh.pub/dns-query https://doh.360.cn
 [/0dt83e18342.xin/]https://doh.pub/dns-query https://doh.360.cn
 [/0du.net/]https://doh.pub/dns-query https://doh.360.cn
 [/0du4br04412.xin/]https://doh.pub/dns-query https://doh.360.cn
@@ -3012,7 +3008,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/2handsmt.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2haohr.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2heng.xin/]https://doh.pub/dns-query https://doh.360.cn
-[/2hu.net/]https://doh.pub/dns-query https://doh.360.cn
 [/2hua.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2i1i.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2ibook.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -3064,7 +3059,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/2tubaobao.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/2tx.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2umj.com/]https://doh.pub/dns-query https://doh.360.cn
-[/2uroz.info/]https://doh.pub/dns-query https://doh.360.cn
 [/2v8d.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2v9t3xf9z2.com/]https://doh.pub/dns-query https://doh.360.cn
 [/2w.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -3858,7 +3852,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/39hd.com/]https://doh.pub/dns-query https://doh.360.cn
 [/39health.com/]https://doh.pub/dns-query https://doh.360.cn
 [/39jks.com/]https://doh.pub/dns-query https://doh.360.cn
-[/39jz.com/]https://doh.pub/dns-query https://doh.360.cn
 [/39kan.com/]https://doh.pub/dns-query https://doh.360.cn
 [/39meitu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/39mob.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -12734,7 +12727,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/baijincdn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/baijingapp.com/]https://doh.pub/dns-query https://doh.360.cn
 [/baijob.com/]https://doh.pub/dns-query https://doh.360.cn
-[/baijunjz.com/]https://doh.pub/dns-query https://doh.360.cn
 [/baijunyao.com/]https://doh.pub/dns-query https://doh.360.cn
 [/baijus.net/]https://doh.pub/dns-query https://doh.360.cn
 [/baijuyi.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -24833,7 +24825,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/cuggw.com/]https://doh.pub/dns-query https://doh.360.cn
 [/cugroup.com/]https://doh.pub/dns-query https://doh.360.cn
 [/cuhnj.com/]https://doh.pub/dns-query https://doh.360.cn
-[/cui1000.com/]https://doh.pub/dns-query https://doh.360.cn
 [/cuihuan.net/]https://doh.pub/dns-query https://doh.360.cn
 [/cuijiahua.com/]https://doh.pub/dns-query https://doh.360.cn
 [/cuilai.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -25475,7 +25466,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/dadongwu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/dadou.com/]https://doh.pub/dns-query https://doh.360.cn
 [/daduoduo.com/]https://doh.pub/dns-query https://doh.360.cn
-[/daduofa.com/]https://doh.pub/dns-query https://doh.360.cn
 [/dadushixiecheng.com/]https://doh.pub/dns-query https://doh.360.cn
 [/daerzhu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/daeshin-china.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -30648,7 +30638,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/enthalpy.space/]https://doh.pub/dns-query https://doh.360.cn
 [/entive.com/]https://doh.pub/dns-query https://doh.360.cn
 [/entstudy.com/]https://doh.pub/dns-query https://doh.360.cn
-[/enuomachinery.net/]https://doh.pub/dns-query https://doh.360.cn
 [/envi-ch.com/]https://doh.pub/dns-query https://doh.360.cn
 [/envisionagents.com/]https://doh.pub/dns-query https://doh.360.cn
 [/envisioncn.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -31404,7 +31393,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/eyingchuang.com/]https://doh.pub/dns-query https://doh.360.cn
 [/eyingyubao.com/]https://doh.pub/dns-query https://doh.360.cn
 [/eyiwu.com/]https://doh.pub/dns-query https://doh.360.cn
-[/eyiyoxz.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/eyoodns.com/]https://doh.pub/dns-query https://doh.360.cn
 [/eyoogo.com/]https://doh.pub/dns-query https://doh.360.cn
 [/eyosc.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -33111,7 +33099,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/fm960.net/]https://doh.pub/dns-query https://doh.360.cn
 [/fmbimg.com/]https://doh.pub/dns-query https://doh.360.cn
 [/fmcoprc.gov.mo/]https://doh.pub/dns-query https://doh.360.cn
-[/fmd360.com/]https://doh.pub/dns-query https://doh.360.cn
 [/fmetro.net/]https://doh.pub/dns-query https://doh.360.cn
 [/fmi33.com/]https://doh.pub/dns-query https://doh.360.cn
 [/fmjmm.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -33467,7 +33454,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/freemancn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/freemindworld.com/]https://doh.pub/dns-query https://doh.360.cn
 [/freemoban.com/]https://doh.pub/dns-query https://doh.360.cn
-[/freemudgame.com/]https://doh.pub/dns-query https://doh.360.cn
 [/freemypay.com/]https://doh.pub/dns-query https://doh.360.cn
 [/freeoa.net/]https://doh.pub/dns-query https://doh.360.cn
 [/freeovp.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -35834,7 +35820,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/ghoffice.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ghost-him.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ghost11.com/]https://doh.pub/dns-query https://doh.360.cn
-[/ghost32.net/]https://doh.pub/dns-query https://doh.360.cn
 [/ghost64.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ghostchu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ghostoact.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -37083,7 +37068,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/groupjh.com/]https://doh.pub/dns-query https://doh.360.cn
 [/groupjx.com/]https://doh.pub/dns-query https://doh.360.cn
 [/grouplus.com/]https://doh.pub/dns-query https://doh.360.cn
-[/groupshenxi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/growatt.com/]https://doh.pub/dns-query https://doh.360.cn
 [/growful.com/]https://doh.pub/dns-query https://doh.360.cn
 [/growingio.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -40716,7 +40700,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/halobear.com/]https://doh.pub/dns-query https://doh.360.cn
 [/halomobi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/halopepper.com/]https://doh.pub/dns-query https://doh.360.cn
-[/halsplastics.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haluan2u.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haluoha.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haluolinks.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -40956,7 +40939,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/hao251.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hao268.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hao315.com/]https://doh.pub/dns-query https://doh.360.cn
-[/hao353.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hao360.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hao3gp.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hao5.net/]https://doh.pub/dns-query https://doh.360.cn
@@ -41143,7 +41125,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/haosf.net/]https://doh.pub/dns-query https://doh.360.cn
 [/haoshangqi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haoshanxi.com/]https://doh.pub/dns-query https://doh.360.cn
-[/haosheng168.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haoshengmall.com/]https://doh.pub/dns-query https://doh.360.cn
 [/haoshengyin.org/]https://doh.pub/dns-query https://doh.360.cn
 [/haoshenqi.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -42585,7 +42566,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/heythings-iot.com/]https://doh.pub/dns-query https://doh.360.cn
 [/heytime.com/]https://doh.pub/dns-query https://doh.360.cn
 [/heyuanxw.com/]https://doh.pub/dns-query https://doh.360.cn
-[/heyuedi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/heyun100.com/]https://doh.pub/dns-query https://doh.360.cn
 [/heyunnet.com/]https://doh.pub/dns-query https://doh.360.cn
 [/heywhale.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -44359,6 +44339,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/hotgamehl.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hotgopark.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hotiis.com/]https://doh.pub/dns-query https://doh.360.cn
+[/hotjk007.asia/]https://doh.pub/dns-query https://doh.360.cn
 [/hotkidclub.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hotking.com/]https://doh.pub/dns-query https://doh.360.cn
 [/hotlcd.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -51816,7 +51797,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/jitaba.net/]https://doh.pub/dns-query https://doh.360.cn
 [/jitabang.com/]https://doh.pub/dns-query https://doh.360.cn
 [/jitadaren.com/]https://doh.pub/dns-query https://doh.360.cn
-[/jitadog.com/]https://doh.pub/dns-query https://doh.360.cn
 [/jitailian.com/]https://doh.pub/dns-query https://doh.360.cn
 [/jitaivalve.com/]https://doh.pub/dns-query https://doh.360.cn
 [/jitangcn.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -54743,7 +54723,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/kanyouxi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/kanyouxi.tv/]https://doh.pub/dns-query https://doh.360.cn
 [/kanyun.com/]https://doh.pub/dns-query https://doh.360.cn
-[/kanzhekou.com/]https://doh.pub/dns-query https://doh.360.cn
 [/kanzhun.com/]https://doh.pub/dns-query https://doh.360.cn
 [/kanzuixian.com/]https://doh.pub/dns-query https://doh.360.cn
 [/kao100.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -57285,7 +57264,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/lcdfans.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lcdhome.net/]https://doh.pub/dns-query https://doh.360.cn
 [/lcdtz.com/]https://doh.pub/dns-query https://doh.360.cn
-[/lcdushi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lcdwiki.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lcdzsww.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lcenn.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -57299,7 +57277,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/lcgjcj.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lcgod.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lchdf.work/]https://doh.pub/dns-query https://doh.360.cn
-[/lchfunv.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/lchot.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lchzzs.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lciuyou.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -59809,7 +59786,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/lslgzn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lsmaps.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lsmtjy.com/]https://doh.pub/dns-query https://doh.360.cn
-[/lsmzt.cc/]https://doh.pub/dns-query https://doh.360.cn
 [/lsnm.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lsoos.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lsplayer.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -59906,7 +59882,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/lttconn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lttmgc.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lttvip.com/]https://doh.pub/dns-query https://doh.360.cn
-[/ltwkw.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ltwy.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ltxbbs.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ltxhglass.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -60247,7 +60222,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/lvkcn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lvke.wiki/]https://doh.pub/dns-query https://doh.360.cn
 [/lvkhouse.com/]https://doh.pub/dns-query https://doh.360.cn
-[/lvkun.site/]https://doh.pub/dns-query https://doh.360.cn
 [/lvluowang.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lvlvlvyou.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lvmae.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -60382,6 +60356,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/lxny.vip/]https://doh.pub/dns-query https://doh.360.cn
 [/lxq7t234u.shop/]https://doh.pub/dns-query https://doh.360.cn
 [/lxqrmyy.com/]https://doh.pub/dns-query https://doh.360.cn
+[/lxqskj.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lxrcsc.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lxsales.com/]https://doh.pub/dns-query https://doh.360.cn
 [/lxsec.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -64371,7 +64346,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/mycaidan.com/]https://doh.pub/dns-query https://doh.360.cn
 [/mycaigou.com/]https://doh.pub/dns-query https://doh.360.cn
 [/mycaijing.com/]https://doh.pub/dns-query https://doh.360.cn
-[/mycall.click/]https://doh.pub/dns-query https://doh.360.cn
 [/mycar58.com/]https://doh.pub/dns-query https://doh.360.cn
 [/mycaraok.com/]https://doh.pub/dns-query https://doh.360.cn
 [/mycarbar.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -64752,7 +64726,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/naaln.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nabel.cc/]https://doh.pub/dns-query https://doh.360.cn
 [/nabluemedia.com/]https://doh.pub/dns-query https://doh.360.cn
-[/naboyi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nabucuo.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nac88.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nachuan.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -65109,7 +65082,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/nbmzyy.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nbnnn.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/nbocc.com/]https://doh.pub/dns-query https://doh.360.cn
-[/nbocqdm.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/nbosco.com/]https://doh.pub/dns-query https://doh.360.cn
 [/nbpathcent.org/]https://doh.pub/dns-query https://doh.360.cn
 [/nbpmia.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -65435,7 +65407,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/neusoft.com/]https://doh.pub/dns-query https://doh.360.cn
 [/neusoftmedical.com/]https://doh.pub/dns-query https://doh.360.cn
 [/neutrontek.com/]https://doh.pub/dns-query https://doh.360.cn
-[/neux.studio/]https://doh.pub/dns-query https://doh.360.cn
 [/nevem.com/]https://doh.pub/dns-query https://doh.360.cn
 [/new-elegance.com/]https://doh.pub/dns-query https://doh.360.cn
 [/new-mobi.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -67762,7 +67733,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/oldmantvg.net/]https://doh.pub/dns-query https://doh.360.cn
 [/oldpan.me/]https://doh.pub/dns-query https://doh.360.cn
 [/ole-vod.com/]https://doh.pub/dns-query https://doh.360.cn
-[/olecn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/oleoad.com/]https://doh.pub/dns-query https://doh.360.cn
 [/oli-wolong.com/]https://doh.pub/dns-query https://doh.360.cn
 [/oliannews.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -70083,7 +70053,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/posyn.com/]https://doh.pub/dns-query https://doh.360.cn
 [/poszjia.com/]https://doh.pub/dns-query https://doh.360.cn
 [/potalapalace.com/]https://doh.pub/dns-query https://doh.360.cn
-[/potassiumnitrate-zx.com/]https://doh.pub/dns-query https://doh.360.cn
 [/potensic.com/]https://doh.pub/dns-query https://doh.360.cn
 [/potevio.com/]https://doh.pub/dns-query https://doh.360.cn
 [/potianji.net/]https://doh.pub/dns-query https://doh.360.cn
@@ -72092,7 +72061,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/qkhg.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qking.ink/]https://doh.pub/dns-query https://doh.360.cn
 [/qkisp.com/]https://doh.pub/dns-query https://doh.360.cn
-[/qkixeld.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/qkkj88.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qkkjd.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qkl234.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -72653,7 +72621,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/qudayun.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qudingshui.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qudong.com/]https://doh.pub/dns-query https://doh.360.cn
-[/qudong51.net/]https://doh.pub/dns-query https://doh.360.cn
 [/qudong9.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qudou100.com/]https://doh.pub/dns-query https://doh.360.cn
 [/qudushu.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -77538,6 +77505,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/shclkj.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shcmer.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shcmhr.com/]https://doh.pub/dns-query https://doh.360.cn
+[/shcmnet.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shcngz.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shcsinfo.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shcstheatre.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -78924,7 +78892,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/shuqistat.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shuquge.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shuquge.la/]https://doh.pub/dns-query https://doh.360.cn
-[/shuquta.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shuquxs.com/]https://doh.pub/dns-query https://doh.360.cn
 [/shuquzw.la/]https://doh.pub/dns-query https://doh.360.cn
 [/shuqw.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -81354,6 +81321,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/staticmeow.com/]https://doh.pub/dns-query https://doh.360.cn
 [/statics.cc/]https://doh.pub/dns-query https://doh.360.cn
 [/staticsdd.com/]https://doh.pub/dns-query https://doh.360.cn
+[/staticsim.com/]https://doh.pub/dns-query https://doh.360.cn
 [/staticsoe.com/]https://doh.pub/dns-query https://doh.360.cn
 [/staticsoem.com/]https://doh.pub/dns-query https://doh.360.cn
 [/staticswin.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -85843,7 +85811,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/tjculture.com/]https://doh.pub/dns-query https://doh.360.cn
 [/tjcyts.com/]https://doh.pub/dns-query https://doh.360.cn
 [/tjczjxsb.com/]https://doh.pub/dns-query https://doh.360.cn
-[/tjdeviser.com/]https://doh.pub/dns-query https://doh.360.cn
 [/tjdewy.com/]https://doh.pub/dns-query https://doh.360.cn
 [/tjdyf.com/]https://doh.pub/dns-query https://doh.360.cn
 [/tjeco-city.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -88267,6 +88234,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/ukvisacenterd.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ulab360.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ulamps.com/]https://doh.pub/dns-query https://doh.360.cn
+[/ulanzistudio.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ulanzou.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ulapia.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ule.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -91730,7 +91698,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/wfswjt.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wfsydzxyy.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wfsyzx.net/]https://doh.pub/dns-query https://doh.360.cn
-[/wftihvn.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/wfuyu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wfwzg.xyz/]https://doh.pub/dns-query https://doh.360.cn
 [/wfy.pub/]https://doh.pub/dns-query https://doh.360.cn
@@ -93106,6 +93073,7 @@ https://2n3svh.host.apad.pro/dns-query
 [/wp-china-yes.net/]https://doh.pub/dns-query https://doh.360.cn
 [/wp-hz.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wpan123.com/]https://doh.pub/dns-query https://doh.360.cn
+[/wpassets-gamma.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wpbattery.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wpcsh.com/]https://doh.pub/dns-query https://doh.360.cn
 [/wpdaxue.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -95838,7 +95806,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/xinfenlei.com/]https://doh.pub/dns-query https://doh.360.cn
 [/xinfinite.net/]https://doh.pub/dns-query https://doh.360.cn
 [/xinfox.net/]https://doh.pub/dns-query https://doh.360.cn
-[/xinfree.com/]https://doh.pub/dns-query https://doh.360.cn
 [/xinfuhk.com/]https://doh.pub/dns-query https://doh.360.cn
 [/xinfushe.com/]https://doh.pub/dns-query https://doh.360.cn
 [/xinfuyouxi.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -101627,7 +101594,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/ysepay.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ysext.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ysfog.com/]https://doh.pub/dns-query https://doh.360.cn
-[/ysgang.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ysgfood.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ysghh.com/]https://doh.pub/dns-query https://doh.360.cn
 [/ysgtg.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -102677,7 +102643,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/yuzhenhai.com/]https://doh.pub/dns-query https://doh.360.cn
 [/yuzhiguo.com/]https://doh.pub/dns-query https://doh.360.cn
 [/yuzhike.com/]https://doh.pub/dns-query https://doh.360.cn
-[/yuzhong.biz/]https://doh.pub/dns-query https://doh.360.cn
 [/yuzhong.net/]https://doh.pub/dns-query https://doh.360.cn
 [/yuzhongxxw.com/]https://doh.pub/dns-query https://doh.360.cn
 [/yuzhoua.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -105240,7 +105205,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/zhouxuanyu.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhouyi.biz/]https://doh.pub/dns-query https://doh.360.cn
 [/zhouyi.cc/]https://doh.pub/dns-query https://doh.360.cn
-[/zhouyi114.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhouyiapi.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhouyiy.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhouyou360.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -105341,7 +105305,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/zhuchuang.club/]https://doh.pub/dns-query https://doh.360.cn
 [/zhudai.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhudianquan.com/]https://doh.pub/dns-query https://doh.360.cn
-[/zhufaner.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhufangdianping.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhuge.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zhuge888.com/]https://doh.pub/dns-query https://doh.360.cn
@@ -106936,7 +106899,6 @@ https://2n3svh.host.apad.pro/dns-query
 [/zs-nj.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zs-rh.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zs-united.com/]https://doh.pub/dns-query https://doh.360.cn
-[/zs6y.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zs8q.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zs9.com/]https://doh.pub/dns-query https://doh.360.cn
 [/zs91.com/]https://doh.pub/dns-query https://doh.360.cn
